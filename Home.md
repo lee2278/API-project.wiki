@@ -1,8 +1,8 @@
 Welcome to the API-project wiki!
 
 Airbnb Store Shape:
-
-```store = {
+```
+store = {
   session: {},
   spots: {
     allSpots: {
